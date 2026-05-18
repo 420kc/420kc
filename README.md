@@ -1,5 +1,7 @@
 # Dylan (Dyl) Santoriello
 
+Vecira · missing pieces, built clean · by 420 kc.
+
 AI product engineer building zero-to-one product systems, automation workflows, native client integrations, and live operator surfaces.
 
 ## recent proof
